@@ -8,6 +8,7 @@ UAB „Sutura“ statinis tinklapis [www.sutura.lt](https://www.sutura.lt), talp
 - `404.html`: klaidos puslapis.
 - `css/style.css`: stiliai.
 - `favicon.svg`: piktograma.
+- `img/`: dalijimosi paveikslėliai (`og-lt.png`, `og-en.png`, `og-ru.png`, 1200 × 630) ir `apple-touch-icon.png`. Sugeneruoti skriptu, rankomis neredaguojami.
 - `robots.txt`, `sitemap.xml`: paieškos sistemoms.
 - `.nojekyll`: išjungia Jekyll, failai atiduodami tokie, kokie yra.
 
