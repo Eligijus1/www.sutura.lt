@@ -1,0 +1,18 @@
+# www.sutura.lt
+
+UAB „Sutura“ statinis tinklapis [www.sutura.lt](https://www.sutura.lt), talpinamas GitHub Pages.
+
+- `index.html`: pradinis puslapis lietuvių kalba.
+- `en/index.html`, `ru/index.html`: tas pats puslapis anglų ir rusų kalbomis.
+- `lt/index.html`: nukreipimas iš senojo adreso `/lt` į pradinį puslapį.
+- `404.html`: klaidos puslapis.
+- `css/style.css`: stiliai.
+- `favicon.svg`: piktograma.
+- `robots.txt`, `sitemap.xml`: paieškos sistemoms.
+- `.nojekyll`: išjungia Jekyll, failai atiduodami tokie, kokie yra.
+
+Diegimas: kiekvienas `push` į šaką `main` automatiškai atnaujina tinklapį (GitHub Pages, „Deploy from a branch“, `main`, šakninis katalogas). Kompiliavimo žingsnio nėra.
+
+Keičiant tekstą reikia pakeisti visus tris kalbų failus. Keičiant CSS reikia padidinti versijos numerį nuorodoje `css/style.css?v=1` visuose HTML failuose.
+
+Peržiūra kompiuteryje: atidaryti `index.html` naršyklėje.
